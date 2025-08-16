@@ -193,7 +193,7 @@ async def get_settings():
 @api_router.get("/sessions")
 async def get_sessions():
     try:
-        sessions = await db.chat_sessions.find().sort("updated_at", -1).to_list(50)
+        sessions = await db.chat_sessions.find({}, {"_id": 0}).sort("updated_at", -1).to_list(50)
         return [ChatSession(**session) for session in sessions]
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
