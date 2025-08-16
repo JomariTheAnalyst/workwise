@@ -120,7 +120,7 @@ class OpenRouterClient:
                                 continue
                 else:
                     result = await response.json()
-                    return result
+                    yield result
 
 class GeminiClient:
     def __init__(self, api_key: str):
