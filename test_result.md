@@ -297,12 +297,12 @@ metadata:
 
 test_plan:
   current_focus:
-    - "LLM Integration - OpenRouter API"
-    - "LLM Integration - Gemini API" 
-    - "Chat API Endpoints"
-    - "Settings Management API"
     - "Chat Interface UI"
     - "Settings Modal"
+    - "File Explorer Component"
+    - "Code Editor Component"
+    - "Terminal Component"
+    - "Modern UI Design"
   stuck_tasks: []
   test_all: false
   test_priority: "high_first"
