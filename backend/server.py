@@ -256,14 +256,20 @@ async def chat_completion(request: Dict[str, Any]):
         # Generate response
         if provider == "openrouter":
             client = OpenRouterClient(settings.get("openrouter_api_key"))
-            response = await client.create_chat_completion(
+            response_gen = client.create_chat_completion(
                 messages=messages,
                 model=model,
                 max_tokens=settings.get("max_tokens", 4000),
                 temperature=settings.get("temperature", 0.7)
             )
             
-            if "choices" in response and response["choices"]:
+            # Get the first (and only) response from the async generator
+            response = None
+            async for resp in response_gen:
+                response = resp
+                break
+            
+            if response and "choices" in response and response["choices"]:
                 assistant_content = response["choices"][0]["message"]["content"]
             else:
                 assistant_content = "Sorry, I couldn't generate a response."
