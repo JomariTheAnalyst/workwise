@@ -1,0 +1,89 @@
+{
+  "API Root": {
+    "success": true,
+    "message": "API root endpoint accessible",
+    "details": null,
+    "timestamp": "2025-08-16T05:05:21.864379"
+  },
+  "Settings GET": {
+    "success": true,
+    "message": "Retrieved settings successfully",
+    "details": {
+      "id": "f6a5fdcf-5839-48db-a17f-68c374b1becb",
+      "openrouter_api_key": null,
+      "gemini_api_key": null,
+      "default_provider": "openrouter",
+      "default_model": "anthropic/claude-3.5-sonnet",
+      "system_message": "You are Shadow, an AI coding assistant. Help users with code, debugging, and development tasks.",
+      "max_tokens": 4000,
+      "temperature": 0.7
+    },
+    "timestamp": "2025-08-16T05:05:21.878647"
+  },
+  "Settings POST": {
+    "success": true,
+    "message": "Settings saved successfully",
+    "details": null,
+    "timestamp": "2025-08-16T05:05:21.901400"
+  },
+  "Session Create": {
+    "success": true,
+    "message": "Created session: 36518315-c395-42a1-b09c-79ef07e4f804",
+    "details": null,
+    "timestamp": "2025-08-16T05:05:21.919953"
+  },
+  "Sessions List": {
+    "success": true,
+    "message": "Retrieved 1 sessions",
+    "details": null,
+    "timestamp": "2025-08-16T05:05:21.927283"
+  },
+  "Session Messages": {
+    "success": true,
+    "message": "Retrieved 0 messages",
+    "details": null,
+    "timestamp": "2025-08-16T05:05:21.974609"
+  },
+  "OpenRouter Chat": {
+    "success": false,
+    "message": "HTTP 500: {\"detail\":\"object async_generator can't be used in 'await' expression\"}",
+    "details": null,
+    "timestamp": "2025-08-16T05:05:21.995547"
+  },
+  "Gemini Chat": {
+    "success": true,
+    "message": "Generated response with 3687 characters",
+    "details": null,
+    "timestamp": "2025-08-16T05:05:27.258688"
+  },
+  "File List": {
+    "success": true,
+    "message": "Listed 10 items",
+    "details": null,
+    "timestamp": "2025-08-16T05:05:27.265622"
+  },
+  "File Create": {
+    "success": true,
+    "message": "Created test file successfully",
+    "details": null,
+    "timestamp": "2025-08-16T05:05:27.313878"
+  },
+  "File Read": {
+    "success": true,
+    "message": "Read test file successfully",
+    "details": null,
+    "timestamp": "2025-08-16T05:05:27.361839"
+  },
+  "File Delete": {
+    "success": true,
+    "message": "Deleted test file successfully",
+    "details": null,
+    "timestamp": "2025-08-16T05:05:27.368454"
+  },
+  "Terminal Execute": {
+    "success": true,
+    "message": "Terminal command executed successfully",
+    "details": null,
+    "timestamp": "2025-08-16T05:05:27.416323"
+  }
+}
