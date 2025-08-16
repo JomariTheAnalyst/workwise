@@ -3,87 +3,72 @@
     "success": true,
     "message": "API root endpoint accessible",
     "details": null,
-    "timestamp": "2025-08-16T05:05:21.864379"
+    "timestamp": "2025-08-16T05:06:07.290985"
   },
   "Settings GET": {
-    "success": true,
-    "message": "Retrieved settings successfully",
-    "details": {
-      "id": "f6a5fdcf-5839-48db-a17f-68c374b1becb",
-      "openrouter_api_key": null,
-      "gemini_api_key": null,
-      "default_provider": "openrouter",
-      "default_model": "anthropic/claude-3.5-sonnet",
-      "system_message": "You are Shadow, an AI coding assistant. Help users with code, debugging, and development tasks.",
-      "max_tokens": 4000,
-      "temperature": 0.7
-    },
-    "timestamp": "2025-08-16T05:05:21.878647"
-  },
-  "Settings POST": {
-    "success": true,
-    "message": "Settings saved successfully",
+    "success": false,
+    "message": "HTTP 500: Internal Server Error",
     "details": null,
-    "timestamp": "2025-08-16T05:05:21.901400"
+    "timestamp": "2025-08-16T05:06:07.301893"
   },
   "Session Create": {
     "success": true,
-    "message": "Created session: 36518315-c395-42a1-b09c-79ef07e4f804",
+    "message": "Created session: ea9e9822-8d7b-4160-87f5-07bc496db4af",
     "details": null,
-    "timestamp": "2025-08-16T05:05:21.919953"
+    "timestamp": "2025-08-16T05:06:07.317522"
   },
   "Sessions List": {
     "success": true,
-    "message": "Retrieved 1 sessions",
+    "message": "Retrieved 2 sessions",
     "details": null,
-    "timestamp": "2025-08-16T05:05:21.927283"
+    "timestamp": "2025-08-16T05:06:07.331651"
   },
   "Session Messages": {
     "success": true,
     "message": "Retrieved 0 messages",
     "details": null,
-    "timestamp": "2025-08-16T05:05:21.974609"
+    "timestamp": "2025-08-16T05:06:07.342312"
   },
   "OpenRouter Chat": {
-    "success": false,
-    "message": "HTTP 500: {\"detail\":\"object async_generator can't be used in 'await' expression\"}",
+    "success": true,
+    "message": "Generated response with 384 characters",
     "details": null,
-    "timestamp": "2025-08-16T05:05:21.995547"
+    "timestamp": "2025-08-16T05:06:10.049318"
   },
   "Gemini Chat": {
     "success": true,
-    "message": "Generated response with 3687 characters",
+    "message": "Generated response with 991 characters",
     "details": null,
-    "timestamp": "2025-08-16T05:05:27.258688"
+    "timestamp": "2025-08-16T05:06:11.634021"
   },
   "File List": {
     "success": true,
-    "message": "Listed 10 items",
+    "message": "Listed 11 items",
     "details": null,
-    "timestamp": "2025-08-16T05:05:27.265622"
+    "timestamp": "2025-08-16T05:06:11.642587"
   },
   "File Create": {
     "success": true,
     "message": "Created test file successfully",
     "details": null,
-    "timestamp": "2025-08-16T05:05:27.313878"
+    "timestamp": "2025-08-16T05:06:11.652334"
   },
   "File Read": {
     "success": true,
     "message": "Read test file successfully",
     "details": null,
-    "timestamp": "2025-08-16T05:05:27.361839"
+    "timestamp": "2025-08-16T05:06:11.662132"
   },
   "File Delete": {
     "success": true,
     "message": "Deleted test file successfully",
     "details": null,
-    "timestamp": "2025-08-16T05:05:27.368454"
+    "timestamp": "2025-08-16T05:06:11.711870"
   },
   "Terminal Execute": {
     "success": true,
     "message": "Terminal command executed successfully",
     "details": null,
-    "timestamp": "2025-08-16T05:05:27.416323"
+    "timestamp": "2025-08-16T05:06:11.722697"
   }
 }
