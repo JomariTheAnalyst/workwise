@@ -241,7 +241,7 @@ async def chat_completion(request: Dict[str, Any]):
         
         # Get conversation history
         history = await db.chat_messages.find(
-            {"session_id": session_id}
+            {"session_id": session_id}, {"_id": 0}
         ).sort("timestamp", 1).to_list(100)
         
         messages = []
