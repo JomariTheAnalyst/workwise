@@ -211,7 +211,7 @@ async def create_session():
 async def get_messages(session_id: str):
     try:
         messages = await db.chat_messages.find(
-            {"session_id": session_id}
+            {"session_id": session_id}, {"_id": 0}
         ).sort("timestamp", 1).to_list(1000)
         return [ChatMessage(**msg) for msg in messages]
     except Exception as e:
