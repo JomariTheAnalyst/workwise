@@ -224,7 +224,7 @@ async def chat_completion(request: Dict[str, Any]):
         message = request.get("message")
         
         # Get settings
-        settings = await db.settings.find_one({"id": "default"})
+        settings = await db.settings.find_one({"id": "default"}, {"_id": 0})
         if not settings:
             settings = Settings().dict()
             
