@@ -181,7 +181,7 @@ async def save_settings(settings: Settings):
 @api_router.get("/settings")
 async def get_settings():
     try:
-        settings = await db.settings.find_one({"id": "default"})
+        settings = await db.settings.find_one({"id": "default"}, {"_id": 0})
         if not settings:
             # Return default settings
             default_settings = Settings()
